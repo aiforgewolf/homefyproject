@@ -1,0 +1,32 @@
+{
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "12px",
+    "base": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px",
+    "3xl": "64px"
+  },
+  "borderRadius": {
+    "sm": "4px",
+    "base": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "24px",
+    "pill": "9999px"
+  },
+  "shadows": {
+    "none": "none",
+    "subtle": "0 1px 3px rgba(44, 44, 44, 0.08)",
+    "medium": "0 4px 12px rgba(44, 44, 44, 0.10)",
+    "heavy": "0 8px 24px rgba(44, 44, 44, 0.12)",
+    "colored": "0 4px 16px rgba(123, 158, 137, 0.20)"
+  },
+  "breakpoints": {
+    "mobile": "768px",
+    "tablet": "1024px",
+    "desktop": "1440px"
+  }
+}

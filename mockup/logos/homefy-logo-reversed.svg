@@ -1,0 +1,17 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Reversed Logo for Dark Backgrounds -->
+
+  <!-- Icon: The Home Heart -->
+  <g id="icon">
+    <!-- House/Heart shape in white -->
+    <path d="M30 12C30 12 20 5 15 10C10 15 10 22 10 22L10 40C10 43.3137 12.6863 46 16 46L24 46C25.1046 46 26 45.1046 26 44L26 35C26 33.8954 26.8954 33 28 33L32 33C33.1046 33 34 33.8954 34 35L34 44C34 45.1046 34.8954 46 36 46L44 46C47.3137 46 50 43.3137 50 40L50 22C50 22 50 15 45 10C40 5 30 12 30 12Z" fill="#FFFFFF"/>
+
+    <!-- Window accent -->
+    <rect x="25" y="24" width="10" height="6" rx="1.5" fill="#2C3539" opacity="0.3"/>
+  </g>
+
+  <!-- Wordmark in white -->
+  <g id="wordmark">
+    <text x="65" y="38" font-family="Archivo, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">homefy</text>
+  </g>
+</svg>

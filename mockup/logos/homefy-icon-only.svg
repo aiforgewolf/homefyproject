@@ -1,0 +1,19 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon Only Version for App Icons -->
+
+  <!-- Background for app icon -->
+  <rect width="60" height="60" rx="13" fill="url(#gradient)"/>
+
+  <defs>
+    <linearGradient id="gradient" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EF8B6F"/>
+      <stop offset="1" stop-color="#E07856"/>
+    </linearGradient>
+  </defs>
+
+  <!-- House/Heart shape - adjusted for icon -->
+  <path d="M30 16C30 16 22 10 18 14C14 18 14 24 14 24V40C14 42.7614 16.2386 45 19 45H26C26.8284 45 27.5 44.3284 27.5 43.5V36C27.5 35.1716 28.1716 34.5 29 34.5H31C31.8284 34.5 32.5 35.1716 32.5 36V43.5C32.5 44.3284 33.1716 45 34 45H41C43.7614 45 46 42.7614 46 40V24C46 24 46 18 42 14C38 10 30 16 30 16Z" fill="white"/>
+
+  <!-- Window accent -->
+  <rect x="26" y="26" width="8" height="5" rx="1.5" fill="#E07856" opacity="0.4"/>
+</svg>

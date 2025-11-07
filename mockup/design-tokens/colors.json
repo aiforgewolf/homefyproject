@@ -1,0 +1,71 @@
+{
+  "color": {
+    "primary": {
+      "default": "#7B9E89",
+      "light": "#9CB5A6",
+      "dark": "#5A7C67"
+    },
+    "secondary": {
+      "default": "#C89F8F",
+      "light": "#D9B5A8",
+      "dark": "#A67C6D"
+    },
+    "accent": {
+      "amber": "#E8B563",
+      "amberLight": "#F2CC8F",
+      "amberDark": "#C99849"
+    },
+    "neutral": {
+      "nearBlack": "#2C2C2C",
+      "charcoal": "#4A4A4A",
+      "mediumGray": "#787878",
+      "lightGray": "#C4C4C4",
+      "paleGray": "#E8E8E8",
+      "offWhite": "#F7F7F5",
+      "white": "#FFFFFF"
+    },
+    "semantic": {
+      "success": {
+        "default": "#6B9E7D",
+        "background": "#E8F4EB"
+      },
+      "error": {
+        "default": "#D47B6A",
+        "background": "#FAE8E5"
+      },
+      "info": {
+        "default": "#7A9BAE",
+        "background": "#E6EEF3"
+      },
+      "warning": {
+        "default": "#E8B563",
+        "background": "#F8F2E5"
+      }
+    },
+    "category": {
+      "household": "#7B9E89",
+      "family": "#E8B563",
+      "finance": "#7A9BAE",
+      "health": "#B894A3",
+      "personal": "#9B8E6F"
+    },
+    "text": {
+      "primary": "#2C2C2C",
+      "secondary": "#4A4A4A",
+      "tertiary": "#787878",
+      "disabled": "#C4C4C4",
+      "inverse": "#FFFFFF"
+    },
+    "background": {
+      "app": "#F7F7F5",
+      "surface": "#FFFFFF",
+      "nested": "#F7F7F5"
+    },
+    "border": {
+      "default": "#E8E8E8",
+      "hover": "#C4C4C4",
+      "focus": "#7B9E89",
+      "error": "#D47B6A"
+    }
+  }
+}

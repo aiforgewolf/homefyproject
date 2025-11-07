@@ -1,0 +1,149 @@
+<svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Form Elements Component Library -->
+  <rect width="800" height="900" fill="#FAF7F2"/>
+
+  <!-- Title -->
+  <text x="40" y="50" font-family="Archivo, sans-serif" font-size="24" font-weight="700" fill="#2C3539">Form Elements</text>
+
+  <!-- Input Fields Section -->
+  <text x="40" y="100" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#6B7680">INPUT FIELDS</text>
+
+  <!-- Input - Default -->
+  <g transform="translate(40, 120)">
+    <text x="0" y="-8" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#2C3539">Task Name</text>
+    <rect width="340" height="44" rx="8" fill="#FFFFFF" stroke="#D9DDE0" stroke-width="2"/>
+    <text x="16" y="28" font-family="Inter, sans-serif" font-size="14" fill="#6B7680">Enter task name...</text>
+  </g>
+
+  <!-- Input - Focus -->
+  <g transform="translate(420, 120)">
+    <text x="0" y="-8" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#2C3539">Task Name</text>
+    <rect width="340" height="44" rx="8" fill="#FFFFFF" stroke="#E07856" stroke-width="2"/>
+    <text x="16" y="28" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Buy groceries</text>
+    <line x1="110" y1="18" x2="110" y2="30" stroke="#E07856" stroke-width="2"/>
+  </g>
+
+  <!-- Input - Error -->
+  <g transform="translate(40, 210)">
+    <text x="0" y="-8" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#2C3539">Email Address</text>
+    <rect width="340" height="44" rx="8" fill="#FFFFFF" stroke="#D94A3D" stroke-width="2"/>
+    <text x="16" y="28" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">invalid-email</text>
+    <text x="0" y="60" font-family="Inter, sans-serif" font-size="12" fill="#D94A3D">Please enter a valid email address</text>
+  </g>
+
+  <!-- Input - Disabled -->
+  <g transform="translate(420, 210)">
+    <text x="0" y="-8" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#6B7680" opacity="0.5">Account Type</text>
+    <rect width="340" height="44" rx="8" fill="#F5F5F5" stroke="#D9DDE0" stroke-width="2"/>
+    <text x="16" y="28" font-family="Inter, sans-serif" font-size="14" fill="#6B7680" opacity="0.5">Premium (locked)</text>
+  </g>
+
+  <!-- Text Area -->
+  <g transform="translate(40, 310)">
+    <text x="0" y="-8" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#2C3539">Notes</text>
+    <rect width="720" height="100" rx="8" fill="#FFFFFF" stroke="#D9DDE0" stroke-width="2"/>
+    <text x="16" y="28" font-family="Inter, sans-serif" font-size="14" fill="#6B7680">Add any additional details...</text>
+  </g>
+
+  <!-- Checkboxes Section -->
+  <text x="40" y="470" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#6B7680">CHECKBOXES</text>
+
+  <!-- Checkbox - Unchecked -->
+  <g transform="translate(40, 490)">
+    <rect width="20" height="20" rx="4" fill="#FFFFFF" stroke="#D9DDE0" stroke-width="2"/>
+    <text x="32" y="16" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Clean kitchen</text>
+  </g>
+
+  <!-- Checkbox - Checked -->
+  <g transform="translate(200, 490)">
+    <rect width="20" height="20" rx="4" fill="#E07856"/>
+    <path d="M6 10L9 13L14 7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="16" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Do laundry</text>
+  </g>
+
+  <!-- Checkbox - Disabled -->
+  <g transform="translate(360, 490)">
+    <rect width="20" height="20" rx="4" fill="#F5F5F5" stroke="#D9DDE0" stroke-width="2" opacity="0.5"/>
+    <text x="32" y="16" font-family="Inter, sans-serif" font-size="14" fill="#6B7680" opacity="0.5">Locked task</text>
+  </g>
+
+  <!-- Radio Buttons Section -->
+  <text x="40" y="560" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#6B7680">RADIO BUTTONS</text>
+
+  <!-- Radio - Unselected -->
+  <g transform="translate(40, 580)">
+    <circle cx="10" cy="10" r="9" fill="#FFFFFF" stroke="#D9DDE0" stroke-width="2"/>
+    <text x="32" y="16" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Low Priority</text>
+  </g>
+
+  <!-- Radio - Selected -->
+  <g transform="translate(200, 580)">
+    <circle cx="10" cy="10" r="9" fill="#FFFFFF" stroke="#E07856" stroke-width="2"/>
+    <circle cx="10" cy="10" r="5" fill="#E07856"/>
+    <text x="32" y="16" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Medium Priority</text>
+  </g>
+
+  <!-- Radio - Unselected -->
+  <g transform="translate(400, 580)">
+    <circle cx="10" cy="10" r="9" fill="#FFFFFF" stroke="#D9DDE0" stroke-width="2"/>
+    <text x="32" y="16" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">High Priority</text>
+  </g>
+
+  <!-- Toggle Switch Section -->
+  <text x="40" y="650" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#6B7680">TOGGLE SWITCHES</text>
+
+  <!-- Toggle - Off -->
+  <g transform="translate(40, 670)">
+    <rect width="48" height="28" rx="14" fill="#D9DDE0"/>
+    <circle cx="14" cy="14" r="11" fill="#FFFFFF"/>
+    <text x="60" y="19" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Notifications Off</text>
+  </g>
+
+  <!-- Toggle - On -->
+  <g transform="translate(280, 670)">
+    <rect width="48" height="28" rx="14" fill="#8BA888"/>
+    <circle cx="34" cy="14" r="11" fill="#FFFFFF"/>
+    <text x="60" y="19" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Notifications On</text>
+  </g>
+
+  <!-- Dropdown Section -->
+  <text x="40" y="750" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#6B7680">DROPDOWN SELECT</text>
+
+  <!-- Dropdown - Closed -->
+  <g transform="translate(40, 770)">
+    <text x="0" y="-8" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#2C3539">Category</text>
+    <rect width="340" height="44" rx="8" fill="#FFFFFF" stroke="#D9DDE0" stroke-width="2"/>
+    <text x="16" y="28" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Household</text>
+    <path d="M318 19L324 25L330 19" stroke="#6B7680" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Dropdown - Open -->
+  <g transform="translate(420, 770)">
+    <text x="0" y="-8" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#2C3539">Category</text>
+    <rect width="340" height="44" rx="8" fill="#FFFFFF" stroke="#E07856" stroke-width="2"/>
+    <text x="16" y="28" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Household</text>
+    <path d="M318 25L324 19L330 25" stroke="#E07856" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Dropdown Menu -->
+    <g transform="translate(0, 52)">
+      <rect width="340" height="164" rx="8" fill="#FFFFFF" stroke="#D9DDE0" stroke-width="1"/>
+      <!-- Filter/shadow effect -->
+      <rect width="340" height="164" rx="8" fill="black" opacity="0.04"/>
+
+      <!-- Menu Items -->
+      <g transform="translate(0, 8)">
+        <rect width="340" height="36" fill="#E07856" fill-opacity="0.08"/>
+        <text x="16" y="24" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Household</text>
+      </g>
+      <g transform="translate(0, 44)">
+        <text x="16" y="24" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Shopping</text>
+      </g>
+      <g transform="translate(0, 80)">
+        <text x="16" y="24" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Personal</text>
+      </g>
+      <g transform="translate(0, 116)">
+        <text x="16" y="24" font-family="Inter, sans-serif" font-size="14" fill="#2C3539">Work</text>
+      </g>
+    </g>
+  </g>
+</svg>
