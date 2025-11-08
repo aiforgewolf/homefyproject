@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "name": "homefy-frontend",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://homefy-api.railway.app",
+    "NEXT_TELEMETRY_DISABLED": "1"
+  },
+
+  "build": {
+    "env": {
+      "NEXT_PUBLIC_API_URL": "https://homefy-api.railway.app",
+      "NEXT_TELEMETRY_DISABLED": "1"
+    }
+  },
+
+  "regions": ["iad1"],
+
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
+  ],
+
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/dashboard",
+      "permanent": true
+    }
+  ],
+
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://homefy-api.railway.app/api/:path*"
+    }
+  ],
+
+  "trailingSlash": false,
+
+  "cleanUrls": true,
+
+  "functions": {
+    "app/**/*.tsx": {
+      "memory": 1024,
+      "maxDuration": 10
+    }
+  },
+
+  "crons": []
+}

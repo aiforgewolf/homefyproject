@@ -1,0 +1,61 @@
+# ============================================================================
+# Railway Deployment Configuration for Homefy Backend
+# ============================================================================
+# This file configures how Railway deploys and manages the backend service
+# Documentation: https://docs.railway.app/deploy/config-as-code
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "gunicorn app.main:app --workers 4 --worker-class uvicorn.workers.UvicornWorker --bind 0.0.0.0:$PORT --timeout 120"
+healthcheckPath = "/health"
+healthcheckTimeout = 100
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
+
+# ============================================================================
+# Environment Variables
+# ============================================================================
+# These should be set in Railway dashboard, not in this file
+# This is just documentation of required variables
+#
+# Required:
+# - DATABASE_URL (auto-configured by Railway if using Railway PostgreSQL)
+# - REDIS_URL (auto-configured by Railway if using Railway Redis)
+# - SECRET_KEY
+# - JWT_SECRET_KEY
+# - SUPABASE_URL
+# - SUPABASE_KEY
+# - ENVIRONMENT=production
+#
+# Optional:
+# - CLAUDE_API_KEY (if using Claude for classification)
+# - OLLAMA_BASE_URL (if using Ollama)
+# - SENTRY_DSN (for error tracking)
+# - CORS_ORIGINS (comma-separated list)
+#
+# ============================================================================
+
+# Auto-scaling configuration (Railway Pro plan)
+# [autoscaling]
+# enabled = true
+# minReplicas = 1
+# maxReplicas = 3
+# targetCPU = 80
+# targetMemory = 80
+
+# Resource limits
+[resource]
+# Free tier: 512MB RAM, 0.5 vCPU (500 hours/month)
+# Adjust these based on your Railway plan
+memory = 512
+cpu = 0.5
+
+# Cron jobs (for background tasks)
+# [cron]
+# jobs = [
+#   { name = "cleanup-old-tokens", schedule = "0 2 * * *", command = "python -m app.tasks.cleanup_tokens" },
+#   { name = "send-reminders", schedule = "*/15 * * * *", command = "python -m app.tasks.send_reminders" }
+# ]

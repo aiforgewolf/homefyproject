@@ -1,0 +1,75 @@
+# Homefy Backend Requirements
+# Python 3.11+ required
+
+# FastAPI and ASGI Server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+asyncpg==0.29.0  # PostgreSQL async driver
+alembic==1.12.1  # Database migrations
+psycopg2-binary==2.9.9  # PostgreSQL driver (sync, for Alembic)
+
+# PostgreSQL extensions
+pgvector==0.2.3  # Vector similarity search (future)
+
+# Pydantic and Settings
+pydantic==2.5.2
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# Authentication
+python-jose[cryptography]==3.3.0  # JWT
+passlib[bcrypt]==1.7.4  # Password hashing
+bcrypt==4.1.1
+
+# HTTP Client
+httpx==0.25.2
+
+# File Storage - Supabase
+supabase==2.3.0
+
+# AI/ML - Anthropic Claude
+anthropic==0.7.7
+
+# AI/ML - Ollama (Alternative)
+ollama==0.1.6
+
+# Image Processing
+Pillow==10.1.0
+python-magic==0.4.27  # File type detection
+
+# Rate Limiting
+slowapi==0.1.9
+
+# CORS
+python-cors==1.0.0
+
+# Date/Time
+python-dateutil==2.8.2
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Logging and Monitoring
+structlog==23.2.0
+sentry-sdk[fastapi]==1.38.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+httpx==0.25.2  # For testing with TestClient
+faker==20.1.0  # Test data generation
+
+# Code Quality
+black==23.12.0  # Code formatting
+flake8==6.1.0  # Linting
+mypy==1.7.1  # Type checking
+isort==5.13.0  # Import sorting
+
+# Development
+ipython==8.18.1  # Enhanced REPL
+watchfiles==0.21.0  # File watching for auto-reload
